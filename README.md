@@ -2,8 +2,7 @@
 A music discovery website to search artists and explore their albums.
 
 ## 🚀 Live Demo
-
-[Click here to explore Album Finder](https://YOUR-USERNAME.github.io/album-finder/)
+https://sreeharisree814-max.github.io/album-finder/
 
 ## ✨ Features
 
